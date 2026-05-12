@@ -1,0 +1,23 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Android Studio / VSCode
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Generated
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Logs
+*.log
+
+# Misc
+*.lock
